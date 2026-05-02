@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://menu.radlab.it/quarantotto/sitemap.xml

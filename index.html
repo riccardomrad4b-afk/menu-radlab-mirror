@@ -3,19 +3,344 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Menu Digitali | RAD-LAB</title>
-<meta name="description" content="Menu digitali QR per ristoranti - RAD-LAB, Ischia">
+<title>Menu Digitale QR per ristoranti — RAD LAB</title>
+<meta name="description" content="Menu digitale QR per ristoranti a Ischia. Aggiorni in un attimo, zero ristampe, allergeni sempre chiari. Un servizio RAD LAB.">
 <meta name="robots" content="index, follow">
-<link rel="stylesheet" href="/assets/style.css">
+<meta name="theme-color" content="#1B3A5C">
+
+<link rel="canonical" href="https://menu.radlab.it/">
+
+<meta property="og:title" content="Menu Digitale QR — RAD LAB">
+<meta property="og:description" content="Menu digitale QR per ristoranti. Aggiornamenti in tempo reale, allergeni chiari, zero ristampe.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://menu.radlab.it/">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="RAD LAB">
+<meta property="og:image" content="https://menu.radlab.it/assets/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Menu Digitale QR per ristoranti — RAD LAB">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/assets/images/logo-color.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/zillaslab-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/lexend-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://radlab.it/#organization",
+      "name": "RAD LAB",
+      "url": "https://radlab.it/",
+      "logo": "https://menu.radlab.it/assets/images/logo-color.svg",
+      "areaServed": "IT",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "telephone": "+39-379-365-4568",
+        "availableLanguage": ["it", "en"]
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Menu Digitale QR per ristoranti",
+      "serviceType": "Menu digitale QR code",
+      "provider": { "@id": "https://radlab.it/#organization" },
+      "areaServed": "IT",
+      "description": "Menu digitale QR per ristoranti: aggiornamenti in tempo reale, allergeni chiari, traduzioni italiano/inglese/tedesco, nessuna app da scaricare.",
+      "url": "https://menu.radlab.it/",
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Ristoranti, pizzerie, hotel"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quanto costa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Il menu digitale è dentro i piani RAD LAB. Prezzo fisso al mese, zero sorprese, niente percentuali sulle prenotazioni. Te lo diciamo al volo su WhatsApp, in base al tuo locale."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Devo comprare app o licenze?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Il cliente apre il menu come una pagina internet qualsiasi. Tu gestisci tutto da un pannello che ti diamo noi, semplice come scrivere su WhatsApp."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E gli adesivi col QR chi li stampa?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Noi ti diamo il codice QR pronto, col nome del tuo locale. La stampa su adesivi, vetrofanie o segnatavolo la fai dove preferisci, anche in tipografia di fiducia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso cambiare i prezzi quando voglio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Certo. In trenta secondi modifichi un piatto, un prezzo o un'intera categoria. Il cliente al tavolo vede subito quello nuovo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funziona anche d'inverno se chiudo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sì. Col canone Custodia paghi il 60% nei mesi di chiusura. Tutto resta acceso e prepara la stagione nuova al posto tuo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "E se dopo due mesi non mi piace?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non rinnovi e basta. Garanzia 60 giorni: se non vedi miglioramento, te ne vai senza dover dimostrare nulla."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<div class="container">
-<h1>Menu Digitali</h1>
-<p class="subtitle">Servizio di menu digitali QR per ristoranti</p>
-<p>Un servizio <span class="brand">RAD-LAB</span></p>
-<div class="footer">
-<p><a href="https://radlab.it">radlab.it</a></p>
-</div>
-</div>
+
+<a class="skip-link" href="#main">Salta al contenuto</a>
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="https://radlab.it" aria-label="RAD LAB — vai al sito principale">
+      <img src="assets/images/logo-color.svg" alt="" width="140" height="40">
+      <span class="visually-hidden">RAD LAB</span>
+    </a>
+    <a class="btn btn--ghost" href="https://wa.me/393793654568?text=Ciao%20RAD%20LAB%2C%20vorrei%20info%20sul%20menu%20digitale">
+      Scrivici
+    </a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow">Menu digitale per ristoranti</p>
+        <h1 class="hero__title">Il tuo menu sul telefono dei clienti, sempre aggiornato.</h1>
+        <p class="hero__lead">
+          Tu cambi un piatto dal computer o dal telefono, il cliente lo vede al tavolo dopo trenta secondi.
+          Niente app da scaricare, niente fogli stampati che si perdono.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="https://wa.me/393793654568?text=Ciao%20RAD%20LAB%2C%20vorrei%20info%20sul%20menu%20digitale">
+            Scrivici su WhatsApp
+          </a>
+          <a class="btn btn--ghost" href="#esempio">Guarda un esempio</a>
+        </div>
+      </div>
+      <figure class="hero__visual">
+        <img src="assets/images/hero.jpg" alt="Terrazza di un ristorante mediterraneo al tramonto con vista mare e tavoli apparecchiati." width="1600" height="1100" loading="eager" fetchpriority="high">
+        <figcaption class="visually-hidden">Terrazza di un ristorante mediterraneo al tramonto con vista mare e tavoli apparecchiati.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- COME FUNZIONA — 3 STEP -->
+  <section class="steps" aria-labelledby="steps-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Come funziona</p>
+        <h2 id="steps-title">Tre passaggi, nessuna app da scaricare</h2>
+      </header>
+
+      <ol class="steps__list">
+
+        <li class="step">
+          <span class="step__num" aria-hidden="true">1</span>
+          <figure class="step__visual">
+            <img src="assets/images/step-1.png" alt="Codice QR con logo RAD LAB" width="600" height="412" loading="lazy">
+          </figure>
+          <h3 class="step__title">Ti diamo il codice QR</h3>
+          <p class="step__text">Te lo prepariamo col nome del tuo locale. Stampa e installazione le decidi tu.</p>
+        </li>
+
+        <li class="step">
+          <span class="step__num" aria-hidden="true">2</span>
+          <figure class="step__visual">
+            <img src="assets/images/step-2.png" alt="Mano che inquadra un codice QR con lo smartphone" width="600" height="412" loading="lazy">
+          </figure>
+          <h3 class="step__title">Il cliente apre col telefono</h3>
+          <p class="step__text">Inquadra il codice come fa con una foto. Niente da scaricare.</p>
+        </li>
+
+        <li class="step">
+          <span class="step__num" aria-hidden="true">3</span>
+          <figure class="step__visual">
+            <img src="assets/images/step-3.png" alt="Smartphone che mostra il menu digitale con categorie e piatti" width="600" height="412" loading="lazy">
+          </figure>
+          <h3 class="step__title">Vede il menu in un attimo</h3>
+          <p class="step__text">Piatti, prezzi e allergeni chiari. Anche in inglese e tedesco.</p>
+        </li>
+
+      </ol>
+    </div>
+  </section>
+
+  <!-- BENEFICI -->
+  <section class="benefits" aria-labelledby="benefits-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Perché conviene</p>
+        <h2 id="benefits-title">Risparmi tempo, lavori più tranquillo</h2>
+      </header>
+
+      <ul class="benefits__grid">
+        <li class="benefit">
+          <h3>Aggiorni mentre prepari il caffè</h3>
+          <p>Hai finito le alici? Le togli dal telefono in trenta secondi. Cambi prezzo? Pronto subito.</p>
+        </li>
+        <li class="benefit">
+          <h3>Allergeni in regola, sempre</h3>
+          <p>Ogni piatto ha la sua scheda chiara. Niente fogli stampati che il cameriere non trova.</p>
+        </li>
+        <li class="benefit">
+          <h3>Zero ristampe, zero sorprese</h3>
+          <p>Cambi un prezzo una volta sola. I clienti vedono subito quello giusto, non il vecchio.</p>
+        </li>
+        <li class="benefit">
+          <h3>Italiano, inglese, tedesco</h3>
+          <p>Il cliente sceglie la lingua da solo. Tu pensi alla cucina, non al traduttore.</p>
+        </li>
+        <li class="benefit">
+          <h3>Funziona senza app</h3>
+          <p>Si apre come una pagina internet. Anche su telefoni di qualche anno fa.</p>
+        </li>
+        <li class="benefit">
+          <h3>Menu già caricato</h3>
+          <p>Carichiamo noi piatti, prezzi e allergeni dal tuo menu attuale. Tu pensi al locale.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ESEMPIO -->
+  <section class="example" id="esempio" aria-labelledby="example-title">
+    <div class="container example__inner">
+      <div class="example__copy">
+        <p class="eyebrow">Vedi com'è dal telefono</p>
+        <h2 id="example-title">Provalo prima di decidere</h2>
+        <p>
+          Inquadra il codice col telefono, oppure clicca direttamente.
+          Ti facciamo vedere come starebbe nel tuo locale, senza impegno.
+        </p>
+        <a class="btn btn--primary" href="https://menu.radlab.it/quarantotto/" target="_blank" rel="noopener" aria-label="Apri menu di esempio">
+          Apri menu di esempio
+        </a>
+      </div>
+      <figure class="example__visual">
+        <picture>
+          <source
+            type="image/avif"
+            srcset="assets/images/phone-mockup-440.avif 440w,
+                    assets/images/phone-mockup-660.avif 660w"
+            sizes="(min-width: 768px) 240px, 220px">
+          <source
+            type="image/webp"
+            srcset="assets/images/phone-mockup-440.webp 440w,
+                    assets/images/phone-mockup-660.webp 660w"
+            sizes="(min-width: 768px) 240px, 220px">
+          <img
+            src="assets/images/phone-mockup-440.png"
+            srcset="assets/images/phone-mockup-440.png 440w,
+                    assets/images/phone-mockup-660.png 660w"
+            sizes="(min-width: 768px) 240px, 220px"
+            alt="Menu digitale RAD LAB su iPhone — pizzeria Quarantotto, sezione antipastini"
+            class="example__phone"
+            width="440" height="883"
+            loading="lazy"
+            decoding="async">
+        </picture>
+      </figure>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow">Domande comuni</p>
+        <h2 id="faq-title">Quello che ci chiedono di solito</h2>
+      </header>
+
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>Quanto costa?</summary>
+          <p>Il menu digitale è dentro i piani RAD LAB. Prezzo fisso al mese, zero sorprese, niente percentuali sulle prenotazioni. Te lo diciamo al volo su WhatsApp, in base al tuo locale.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Devo comprare app o licenze?</summary>
+          <p>No. Il cliente apre il menu come una pagina internet qualsiasi. Tu gestisci tutto da un pannello che ti diamo noi, semplice come scrivere su WhatsApp.</p>
+        </details>
+        <details class="faq__item">
+          <summary>E gli adesivi col QR chi li stampa?</summary>
+          <p>Noi ti diamo il codice QR pronto, col nome del tuo locale. La stampa su adesivi, vetrofanie o segnatavolo la fai dove preferisci, anche in tipografia di fiducia.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Posso cambiare i prezzi quando voglio?</summary>
+          <p>Certo. In trenta secondi modifichi un piatto, un prezzo o un'intera categoria. Il cliente al tavolo vede subito quello nuovo.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Funziona anche d'inverno se chiudo?</summary>
+          <p>Sì. Col canone Custodia paghi il 60% nei mesi di chiusura. Tutto resta acceso e prepara la stagione nuova al posto tuo.</p>
+        </details>
+        <details class="faq__item">
+          <summary>E se dopo due mesi non mi piace?</summary>
+          <p>Non rinnovi e basta. Garanzia 60 giorni: se non vedi miglioramento, te ne vai senza dover dimostrare nulla.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINALE -->
+  <section class="cta-final">
+    <div class="container cta-final__inner">
+      <h2>Ti facciamo vedere come starebbe nel tuo locale</h2>
+      <p>Due chiacchiere su WhatsApp, senza impegno. Ti rispondiamo entro la giornata, anche di domenica.</p>
+      <a class="btn btn--primary btn--large" href="https://wa.me/393793654568?text=Ciao%20RAD%20LAB%2C%20vorrei%20info%20sul%20menu%20digitale">
+        Scrivici su WhatsApp
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <a class="brand brand--white" href="https://radlab.it">
+      <img src="assets/images/logo-white.svg" alt="" width="120" height="34">
+      <span class="visually-hidden">RAD LAB</span>
+    </a>
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href="https://radlab.it">Sito principale</a>
+      <a href="https://radlab.it/contatti">Contatti</a>
+      <a href="https://wa.me/393793654568">WhatsApp</a>
+    </nav>
+    <p class="site-footer__copy">© 2026 RAD LAB · Ischia · P.IVA in apertura</p>
+  </div>
+</footer>
+
 </body>
 </html>

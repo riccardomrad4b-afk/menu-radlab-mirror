@@ -1,0 +1,30 @@
+:root {
+  --bg:#12100F; --text:#F3EBDD; --muted:#C7BFB3; --sand:#BBA97A; --red:#D42B2B;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; min-height:100dvh;
+  background:var(--bg); color:var(--text);
+  font-family:"Inter",system-ui,sans-serif;
+  display:flex; align-items:center; justify-content:center;
+  padding: env(safe-area-inset-top,0) 2rem env(safe-area-inset-bottom,0);
+  text-align:center;
+}
+.panel { max-width:520px; }
+.logo { width:80px; height:auto; margin:0 auto 1.5rem; opacity:.9; display:block; }
+h1 {
+  font-family:"Instrument Serif",serif; font-weight:400;
+  font-size:clamp(2rem, 6vw, 3rem); margin:0 0 .8rem; line-height:1.1;
+}
+p { color:var(--muted); margin:0 0 .6rem; line-height:1.55; }
+.home {
+  display:inline-block; margin-top:2rem;
+  padding:.9rem 1.6rem;
+  border:1px solid var(--sand); border-radius:999px;
+  color:var(--text); text-decoration:none;
+  font-size:.78rem; letter-spacing:.22em; text-transform:uppercase;
+  transition: background .2s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  .home:hover { background:rgba(187,169,122,.1); }
+}
